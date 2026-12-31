@@ -7,4 +7,4 @@ source "https://rubygems.org"
 gem "thor", "~> 1.3"
 gem "stripe", "~> 11.6"
 
-gem "debug", "~> 1.9"
+gem "debug", "~> 1.11"
